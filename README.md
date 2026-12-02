@@ -2,7 +2,7 @@
 
 **Real-time 3D procedural ASCII Christmas tree engine built with Python, NumPy, and Pygame.**
 
-Built by [ryo-builds](https://github.com/ryo-builds)
+Built by [evyarcvs](https://github.com/evyarcvs)
 
 ```text
                              \  |  /
@@ -21,7 +21,7 @@ Built by [ryo-builds](https://github.com/ryo-builds)
                      [=X%]  |H|   |H|  [+X#]
        ..--==..--==..--==..--==..--==..--==..--==..--==..
 
-          christmas.ascii // ryo-builds · 88x72 · 30 fps
+          christmas.ascii // evyarcvs · 88x72 · 30 fps
 ```
 
 ---
@@ -158,4 +158,4 @@ All scene constants live near the top of `christmas_tree.py`:
 
 ## License
 
-Released under the [MIT License](./LICENSE). Created by [ryo-builds](https://github.com/ryo-builds).
+Released under the [MIT License](./LICENSE). Created by [evyarcvs](https://github.com/evyarcvs).
